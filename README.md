@@ -2,19 +2,43 @@
 
 # Carlos Martínez
 
-Estudiante de ciberseguridad interesado en Threat Hunting y CTI. Desarrollo ejercicios de análisis defensivo y proyectos de datos con Python, PowerShell, SQL y KQL.
+Estudiante de ciberseguridad interesado en Threat Hunting y CTI. En este perfil reúno investigaciones defensivas, proyectos con IA y ejercicios de análisis de datos.
 
-## Proyectos destacados
+## Investigación defensiva
 
-| Proyecto | Qué encontrarás |
+[**Threat Hunting Portfolio**](https://github.com/Carlos-Martinez-marin/threat-hunting-portfolio) reúne dos casos de telemetría Windows con hipótesis, filtros, evidencias y límites.
+
+![Método de investigación defensiva](https://raw.githubusercontent.com/Carlos-Martinez-marin/threat-hunting-portfolio/main/flujo.svg)
+
+## Proyectos con IA
+
+[**Portfolio de flujos con IA**](https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia) explica tres proyectos originales y ofrece demostraciones reducidas con datos ficticios.
+
+<table>
+<tr>
+<td width="33%"><a href="https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia/tree/main/01-ragnarok"><img src="https://raw.githubusercontent.com/Carlos-Martinez-marin/portfolio-flujos-ia/main/01-ragnarok/portada.png" alt="Ilustración conceptual de Ragnarok"></a></td>
+<td width="33%"><a href="https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia/tree/main/02-candidaturas"><img src="https://raw.githubusercontent.com/Carlos-Martinez-marin/portfolio-flujos-ia/main/02-candidaturas/portada.png" alt="Ilustración conceptual de candidaturas"></a></td>
+<td width="33%"><a href="https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia/tree/main/03-nexus"><img src="https://raw.githubusercontent.com/Carlos-Martinez-marin/portfolio-flujos-ia/main/03-nexus/portada.png" alt="Ilustración conceptual de NEXUS"></a></td>
+</tr>
+<tr>
+<td><strong><a href="https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia/tree/main/01-ragnarok">Ragnarok</a></strong><br>Listas, catálogos y actualizaciones para PC y Android.</td>
+<td><strong><a href="https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia/tree/main/02-candidaturas">Candidaturas</a></strong><br>Búsqueda de ofertas y revisión asistida.</td>
+<td><strong><a href="https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia/tree/main/03-nexus">NEXUS</a></strong><br>Academia en Obsidian y sincronización con tablet.</td>
+</tr>
+</table>
+
+## Análisis de datos
+
+| Proyecto | Qué muestra |
 |---|---|
-| [Threat Hunting](https://github.com/Carlos-Martinez-marin/threat-hunting-portfolio) | Investigaciones defensivas, consultas y pruebas locales |
-| [Flujos de trabajo con IA](https://github.com/Carlos-Martinez-marin/portfolio-flujos-ia) | Casos de automatización, revisión y validación |
-| [Detección de fraude](https://github.com/Carlos-Martinez-marin/fraud-detection-project) | Análisis de transacciones y modelos de clasificación |
-| [Análisis SQL](https://github.com/Carlos-Martinez-marin/sql-analysis-project) | Consultas sobre eventos sintéticos y pruebas con SQLite |
-| [Power BI](https://github.com/Carlos-Martinez-marin/powerbi-dashboard-project) | Diseño de panel con Power Query y DAX |
-| [Excel](https://github.com/Carlos-Martinez-marin/excel-dashboard-project) | Panel de accesos con datos y fórmulas |
+| [SQL](https://github.com/Carlos-Martinez-marin/sql-analysis-project) | Consultas SQLite sobre eventos sintéticos y análisis de ventanas temporales. |
+| [Power BI](https://github.com/Carlos-Martinez-marin/powerbi-dashboard-project) | Diseño de un panel, transformación con Power Query y medidas DAX. |
+| [Excel](https://github.com/Carlos-Martinez-marin/excel-dashboard-project) | Libro de accesos con fórmulas, gráfico y datos de origen. |
+| [Detección de fraude](https://github.com/Carlos-Martinez-marin/fraud-detection-project) | Cuaderno de clasificación. El origen y la privacidad de los datos requieren revisión antes de redistribuirlos. |
 
-## Enfoque
+Los ejercicios de SQL, Power BI y Excel comparten un conjunto sintético. Las páginas explican el alcance de cada trabajo y sus comprobaciones.
 
-En los ejercicios separo los hechos de las hipótesis, documento los límites de los datos y compruebo los resultados. Los casos que emplean IA explican su papel y la revisión realizada.
+## Cómo trabajo
+
+Utilizo IA como apoyo para explorar, programar y documentar. Reviso los resultados, ejecuto pruebas cuando es posible y señalo qué queda pendiente. Los proyectos distinguen las demostraciones públicas de sus sistemas originales.
+
