@@ -6,7 +6,7 @@ Estudiante de ciberseguridad interesado en Threat Hunting y CTI. En este perfil 
 
 ## Investigación defensiva
 
-[**Threat Hunting Portfolio**](https://github.com/Carlos-Martinez-marin/threat-hunting-portfolio) reúne dos casos de telemetría Windows con hipótesis, filtros, evidencias y límites.
+[**Threat Hunting Portfolio**](https://github.com/Carlos-Martinez-marin/threat-hunting-portfolio) reúne dos casos de telemetría Windows y un laboratorio de revisión de KQL con IA, con hipótesis, evidencias y límites.
 
 ![Método de investigación defensiva](https://raw.githubusercontent.com/Carlos-Martinez-marin/threat-hunting-portfolio/main/flujo.svg)
 
