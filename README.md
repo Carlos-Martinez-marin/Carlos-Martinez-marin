@@ -2,7 +2,7 @@
 
 # Carlos Martínez
 
-Estudiante de ciberseguridad interesado en Threat Hunting y CTI. En este perfil reúno investigaciones defensivas, proyectos con IA y ejercicios de análisis de datos.
+Ciberseguridad defensiva, Threat Hunting y CTI. Este perfil reúne investigaciones sobre telemetría, proyectos con IA y análisis de datos.
 
 ## Investigación defensiva
 
@@ -36,7 +36,7 @@ Estudiante de ciberseguridad interesado en Threat Hunting y CTI. En este perfil 
 | [Excel](https://github.com/Carlos-Martinez-marin/excel-dashboard-project) | Libro de accesos con fórmulas, gráfico y datos de origen. |
 | [Detección de fraude](https://github.com/Carlos-Martinez-marin/fraud-detection-project) | Cuaderno de clasificación. El origen y la privacidad de los datos requieren revisión antes de redistribuirlos. |
 
-Los ejercicios de SQL, Power BI y Excel comparten un conjunto sintético. Las páginas explican el alcance de cada trabajo y sus comprobaciones.
+Los proyectos de SQL, Power BI y Excel comparten un conjunto sintético. Las páginas explican el alcance de cada trabajo y sus comprobaciones.
 
 ## Cómo trabajo
 
